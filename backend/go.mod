@@ -11,7 +11,7 @@ require (
 	github.com/getkin/kin-openapi v0.153.0
 	github.com/google/uuid v1.6.0
 	github.com/jackc/pgx/v5 v5.12.0
-	github.com/labstack/echo/v4 v4.16.3
+	github.com/labstack/echo/v4 v4.16.6
 	github.com/oapi-codegen/echo-middleware v1.2.1
 	github.com/oapi-codegen/runtime v1.8.0
 	golang.org/x/crypto v0.58.0
